@@ -1,0 +1,35 @@
+[
+    {
+    "account":"112201",
+    "debit":69.87,
+    "custcoldebit_base_currency":547.78,
+    "custtype":"外部客户",
+    "name":"C33528",
+    "custcolorder_id":"2334934",
+    "memo":"AR for Sep",
+    "cseg_dlsegement_bu":1,
+    "custcoldd_business_model":1,
+    "custcolserviceitem":1,
+    "custcolactype":1,
+    "custcolorder_source":1,
+    "custcolarea_client_location":"US",
+    "custcolarea_hotel_location":"JP"
+    },
+    {
+    "account":"112201",
+    "credit":6.987,
+    "custcolcredit_base_currency":54.78,
+    "custtype":"外部客户",
+    "name":"C33528",
+    "custcolorder_id":"2334934",
+    "memo":"AR for Sep",
+    "cseg_dlsegement_bu":1,
+    "custcoldd_business_model":1,
+    "custcolserviceitem":1,
+    "custcolactype":1,
+    "custcolorder_source":1,
+    "custcolarea_client_location":"US",
+    "custcolarea_hotel_location":"JP"
+    }
+]
+    
